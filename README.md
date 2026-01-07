@@ -1,4 +1,4 @@
-# winter-olympics-and-economies
+# winter-games-and-econ
 
 Graphics created with [bluprint_graphics-kit](https://github.com/reuters-graphics/bluprint_graphics-kit).
 
