@@ -1,0 +1,20 @@
+{
+  "storyboards": {
+    "cmk3vnf9x0003jl04yt7v1k0o": {
+      "name": "Winter Games and econ",
+      "rngsIo": "https://www.rngs.io/storyboards/cmk3vnf9x0003jl04yt7v1k0o/",
+      "stories": {
+        "cmk3vnftn0004jl047cd03dde": {
+          "name": "page-en",
+          "rngsIo": "https://www.rngs.io/storyboards/cmk3vnf9x0003jl04yt7v1k0o/story/cmk3vnftn0004jl047cd03dde/",
+          "syncPath": "locales/en/content.json"
+        },
+        "cmk3vnhgx0005jl04s2kslmb2": {
+          "name": "embeds",
+          "rngsIo": "https://www.rngs.io/storyboards/cmk3vnf9x0003jl04yt7v1k0o/story/cmk3vnhgx0005jl04s2kslmb2/",
+          "syncPath": "locales/en/embeds.json"
+        }
+      }
+    }
+  }
+}
